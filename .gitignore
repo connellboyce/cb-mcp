@@ -1,0 +1,20 @@
+# Python, Virtual Envs, & IDEs
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+.mypy_cache/
+
+# Project Specific
+*.log
+*.sqlite
+.claude/worktrees/
+.cursorrules
+
+# Local Test Files (to be ignored)
+/test.py
+/server.py
+plans/
